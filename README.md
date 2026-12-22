@@ -1,24 +1,65 @@
-# 💫 About Me:
-I work with HyperNym as Software Developer
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abdullah_muqaddim) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abdullah-khan-dcse-uet/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullahkhan201916@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AbdullahKhan286&theme=merko&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AbdullahKhan286&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahKhan286&theme=merko&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AbdullahKhan286&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AbdullahKhan286&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=AbdullahKhan286&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- HEADER -->
+<div align="center">
+  <img width="100%" alt="Abdullah Khan — Software Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:164E63,100:0891B2&height=220&section=header&text=Abdullah%20Khan&fontSize=54&fontColor=FFFFFF&fontAlignY=37&desc=Software%20Developer%20%7C%20Mobile%20%26%20Full-Stack&descSize=17&descAlignY=59" />  <h3>Building connected digital experiences, from mobile to backend.</h3>
+  <p>Software Developer at <strong>HyperNym</strong></p>  <a href="https://www.linkedin.com/in/abdullah-khan-dcse-uet/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:abdullahkhan201916@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://instagram.com/abdullah_muqaddim"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://github.com/AbdullahKhan286?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <br />
+  <br />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=AbdullahKhan286&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" />
+</div>01 / About me
+I'm Abdullah Khan, a Software Developer at HyperNym with a focus on mobile applications, full-stack development, and connected software systems. I enjoy bringing together intuitive interfaces, reliable APIs, and modern cloud technologies to build practical digital products.
+- Mobile: Cross-platform development with Flutter and Dart.
+- Full-stack: Web applications, backend services, and API integrations.
+- Infrastructure: Cloud platforms, databases, containers, and developer tooling.
+- Engineering interests: Maintainable architecture, scalable systems, and continuous learning.
+02 / Technology stack
+<!-- Core technologies are kept visible; the broader toolkit is expandable. -->Mobile development
+<p><img alt="Flutter, Dart, Kotlin, Java" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java&theme=dark" /></p>Flutter · Dart · Kotlin · Java
+Frontend & web
+<p><img alt="React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Redux, Vite" src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css,redux,vite&theme=dark&perline=8" /></p>React · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3 · Redux · Vite
+Backend & APIs
+<p><img alt="Node.js, Express, Python, FastAPI, Flask" src="https://skillicons.dev/icons?i=nodejs,express,py,fastapi,flask&theme=dark" /></p>Node.js · Express.js · Python · FastAPI · Flask · REST APIs · JWT · Socket.IO
+Databases & backend services
+<p><img alt="PostgreSQL, MongoDB, MySQL, SQLite, Supabase, Firebase, Appwrite" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,supabase,firebase,appwrite&theme=dark" /></p>PostgreSQL · MongoDB · MySQL · SQLite · Supabase · Firebase · Appwrite
+Cloud & DevOps
+<p><img alt="AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions, Nginx" src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,githubactions,nginx&theme=dark&perline=8" /></p>AWS · Azure · Google Cloud · Docker · Kubernetes · Terraform · GitHub Actions · Nginx
+<details>
+<summary><strong>Explore my complete toolkit</strong></summary>
+Area	Technologies
+Languages & scripting	C++, Bash, Markdown
+Web & application tooling	React Router, Context API, jQuery, npm, Yarn, ESLint, Prettier
+Data & messaging	MariaDB, Microsoft SQL Server, Amazon DynamoDB, Apache Kafka, Apache Spark
+Cloud & infrastructure	OpenStack, Vercel, Render, Jenkins, Apache HTTP Server, Grafana
+AI, ML & analytics	TensorFlow, Keras, scikit-learn, OpenCV, NumPy, Pandas, SciPy, Matplotlib, Plotly, Streamlit, Power BI
+API & integrations	Postman, Swagger, Twilio
+Systems & embedded	Arduino, Raspberry Pi, OpenGL, CMake, Gradle, FFmpeg
+Collaboration & design	Git, GitHub, Figma, Jira, Notion, Windows Terminal
+</details>03 / GitHub activity
+<div align="center">
+  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AbdullahKhan286&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=22D3EE&text_color=C9D1D9" />
+  <img width="49%" alt="GitHub contribution streak" src="https://nirzak-streak-stats.vercel.app/?user=AbdullahKhan286&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22D3EE&fire=67E8F9&currStreakLabel=67E8F9" />
+  <br />
+  <img width="49%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahKhan286&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" />
+  <br />
+  <br />
+  <img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahKhan286&bg_color=0D1117&color=67E8F9&line=22D3EE&point=FFFFFF&area=true&area_color=0891B2&hide_border=true&custom_title=Contribution%20Activity" />
+</div><details>
+<summary><strong>GitHub achievements & contributed repositories</strong></summary>
+<div align="center">
+  <img width="100%" alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=AbdullahKhan286&theme=algolia&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" />
+  <br />
+  <img width="85%" alt="Top contributed repositories" src="https://github-contributor-stats.vercel.app/api?username=AbdullahKhan286&limit=5&theme=github_dark&combine_all_yearly_contributions=true&hide_border=true" />
+</div></details>04 / Let's connect
+I'm interested in building meaningful software, collaborating on challenging engineering projects, and creating products with long-term value.
+<div align="center">
+  <strong>Have a project or an opportunity in mind? Let's talk.</strong>
+  <br />
+  <br />
+  <a href="mailto:abdullahkhan201916@gmail.com"><img alt="Get in touch by email" src="https://img.shields.io/badge/Get%20in%20touch-0891B2?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/abdullah-khan-dcse-uet/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <br />
+  <br />
+  <img width="100%" alt="Decorative footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:164E63,100:0891B2&height=105&section=footer" />
+</div>
