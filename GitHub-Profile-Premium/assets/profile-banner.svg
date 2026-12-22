@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title desc">
+  <title id="title">Abdullah Khan — Software Developer</title><desc id="desc">Mobile, full-stack and cloud engineering. Software Developer at HyperNym.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F1D"/><stop offset="1" stop-color="#142A40"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91B5D9" stroke-opacity=".07"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#22D3EE" stop-opacity=".17"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1200" height="290" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)"><rect width="1200" height="290" fill="url(#bg)"/><rect width="1200" height="290" fill="url(#grid)"/><ellipse cx="970" cy="96" rx="330" ry="240" fill="url(#glow)"/>
+    <g stroke="#67E8F9" stroke-width="1.5" fill="none" opacity=".25"><path d="M825 0v34l70 70h130l62 62h113M940 0v30l55 55h115l90 90M820 290v-46l53-53h75l60 60h192M1012 290v-32l42-42h146"/><circle cx="895" cy="104" r="5"/><circle cx="948" cy="191" r="5"/><circle cx="1109" cy="85" r="4"/></g>
+    <rect x="50" y="40" width="9" height="9" rx="4.5" fill="#22D3EE"/><text x="70" y="50" fill="#A5DDE9" font-family="monospace" font-size="16" letter-spacing="2">ENGINEERING PORTFOLIO</text>
+    <text x="48" y="123" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700">Abdullah Khan</text>
+    <text x="52" y="162" fill="#67E8F9" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Software Developer · HyperNym</text>
+    <text x="52" y="202" fill="#B5C6D8" font-family="Arial, Helvetica, sans-serif" font-size="19">Mobile engineering  /  Full-stack development  /  Cloud systems</text>
+    <path d="M53 238H680" stroke="#294457"/><text x="53" y="263" fill="#A6B9CF" font-family="monospace" font-size="15">DESIGN. BUILD. DEPLOY. IMPROVE.</text>
+    <rect x="920" y="69" width="180" height="152" rx="22" fill="#101D30" stroke="#34556A"/><path d="M978 115l-25 30 25 30m64-60l25 30-25 30m-21-67l-23 75" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="0" y="285" width="1200" height="5" fill="url(#accent)"/>
+  </g><rect x=".5" y=".5" width="1199" height="289" rx="18" fill="none" stroke="#34556A"/>
+</svg>
