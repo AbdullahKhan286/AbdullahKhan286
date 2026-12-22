@@ -1,0 +1,1 @@
+Upload README.md and the assets folder to the root of github.com/AbdullahKhan286/AbdullahKhan286. Preserve the assets/profile-banner.svg path. Commit both. GitHub renders the README automatically. The banner is local to your repository; badges and statistics use external services and may occasionally be unavailable. No changes have been made to your GitHub account.
